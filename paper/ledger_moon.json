@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 907.95,
-  "open": null,
+  "open": {
+    "date": "2026-12-28",
+    "symbol": "CIFR",
+    "qty": 260,
+    "fill": 6.96,
+    "fill_time": "10:27",
+    "stop": 6.56,
+    "target": null,
+    "max_loss": 104.0,
+    "or_high": 6.94,
+    "or_low": 6.57,
+    "leverage": 2.0,
+    "range_pct": 5.63
+  },
   "days": [
     {
       "date": "2026-11-16",

@@ -1,7 +1,22 @@
 {
   "start": 500.0,
   "equity": 495.73,
-  "open": null,
+  "open": {
+    "date": "2026-12-28",
+    "symbol": "CHTR",
+    "qty": 2,
+    "fill": 185.97,
+    "fill_time": "10:27",
+    "stop": 184.22,
+    "target": 189.47,
+    "max_loss": 3.5,
+    "or_high": 185.38,
+    "or_low": 183.06,
+    "skipped": [
+      "APP: sizing refused (No order: one share of APP costs $502.53, more than your position cap limit (90% of $495.7)",
+      "BB: back under its range high"
+    ]
+  },
   "days": [
     {
       "date": "2026-11-11",
