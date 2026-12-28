@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 301.12,
-  "open": null,
+  "open": {
+    "date": "2026-12-28",
+    "symbol": "DLTR",
+    "qty": 3,
+    "fill": 155.1,
+    "fill_time": "10:51",
+    "stop": 147.86,
+    "target": null,
+    "max_loss": 21.72,
+    "or_high": 154.48,
+    "or_low": 147.87,
+    "leverage": 2.0,
+    "trade_no": 1,
+    "range_pct": 4.47
+  },
   "trades": [
     {
       "date": "2026-12-18",
