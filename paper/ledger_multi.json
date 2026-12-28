@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 301.12,
-  "open": {
-    "date": "2026-12-28",
-    "symbol": "DLTR",
-    "qty": 3,
-    "fill": 155.1,
-    "fill_time": "10:51",
-    "stop": 147.86,
-    "target": null,
-    "max_loss": 21.72,
-    "or_high": 154.48,
-    "or_low": 147.87,
-    "leverage": 2.0,
-    "trade_no": 1,
-    "range_pct": 4.47
-  },
+  "equity": 296.62,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-18",
@@ -121,6 +107,27 @@
       "pnl": 16.32,
       "ret_pct": 5.73,
       "equity": 301.12
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "DLTR",
+      "qty": 3,
+      "fill": 155.1,
+      "fill_time": "10:51",
+      "stop": 147.86,
+      "target": null,
+      "max_loss": 21.72,
+      "or_high": 154.48,
+      "or_low": 147.87,
+      "leverage": 2.0,
+      "trade_no": 1,
+      "range_pct": 4.47,
+      "exit": 153.6,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -4.5,
+      "ret_pct": -1.49,
+      "equity": 296.62
     }
   ]
 }

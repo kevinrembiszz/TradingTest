@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 907.95,
-  "open": {
-    "date": "2026-12-28",
-    "symbol": "CIFR",
-    "qty": 260,
-    "fill": 6.96,
-    "fill_time": "10:27",
-    "stop": 6.56,
-    "target": null,
-    "max_loss": 104.0,
-    "or_high": 6.94,
-    "or_low": 6.57,
-    "leverage": 2.0,
-    "range_pct": 5.63
-  },
+  "equity": 983.35,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -575,6 +562,26 @@
       "pnl": 30.0,
       "ret_pct": 3.42,
       "equity": 907.95
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "CIFR",
+      "qty": 260,
+      "fill": 6.96,
+      "fill_time": "10:27",
+      "stop": 6.56,
+      "target": null,
+      "max_loss": 104.0,
+      "or_high": 6.94,
+      "or_low": 6.57,
+      "leverage": 2.0,
+      "range_pct": 5.63,
+      "exit": 7.25,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 75.4,
+      "ret_pct": 8.3,
+      "equity": 983.35
     }
   ]
 }

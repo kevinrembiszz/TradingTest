@@ -1,23 +1,7 @@
 {
   "start": 500.0,
-  "equity": 495.39,
-  "open": {
-    "date": "2026-12-28",
-    "symbol": "DLTR",
-    "fill": 154.67,
-    "stop": 147.86,
-    "or_high": 154.48,
-    "or_low": 147.87,
-    "qty": 1,
-    "fill_time": "10:56",
-    "target": null,
-    "max_loss": 8.32,
-    "risk_pct": 1.68,
-    "leverage": 0.31,
-    "trade_no": 1,
-    "stamp": "RISK | RISKDESK 2026-12-28 DLTR | PASS | 1 sh, stressed risk 1.68%",
-    "range_pct": 4.47
-  },
+  "equity": 494.32,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-21",
@@ -110,6 +94,29 @@
       "pnl": 1.84,
       "ret_pct": 0.37,
       "equity": 495.39
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "DLTR",
+      "fill": 154.67,
+      "stop": 147.86,
+      "or_high": 154.48,
+      "or_low": 147.87,
+      "qty": 1,
+      "fill_time": "10:56",
+      "target": null,
+      "max_loss": 8.32,
+      "risk_pct": 1.68,
+      "leverage": 0.31,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-28 DLTR | PASS | 1 sh, stressed risk 1.68%",
+      "range_pct": 4.47,
+      "exit": 153.6,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -1.07,
+      "ret_pct": -0.22,
+      "equity": 494.32
     }
   ],
   "rejects": [

@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 491.04,
-  "open": {
-    "date": "2026-12-28",
-    "symbol": "CHTR",
-    "qty": 2,
-    "fill": 185.97,
-    "fill_time": "10:27",
-    "stop": 184.22,
-    "target": 189.47,
-    "max_loss": 3.5,
-    "or_high": 185.38,
-    "or_low": 183.06
-  },
+  "equity": 487.52,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -571,6 +560,24 @@
       "pnl": 2.48,
       "ret_pct": 0.51,
       "equity": 491.04
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "CHTR",
+      "qty": 2,
+      "fill": 185.97,
+      "fill_time": "10:27",
+      "stop": 184.22,
+      "target": 189.47,
+      "max_loss": 3.5,
+      "or_high": 185.38,
+      "or_low": 183.06,
+      "exit": 184.21,
+      "exit_how": "stop",
+      "exit_time": "15:00",
+      "pnl": -3.52,
+      "ret_pct": -0.72,
+      "equity": 487.52
     }
   ]
 }
