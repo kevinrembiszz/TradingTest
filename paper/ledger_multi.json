@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 296.62,
-  "open": null,
+  "open": {
+    "date": "2026-12-29",
+    "symbol": "BEP",
+    "qty": 16,
+    "fill": 36.59,
+    "fill_time": "10:42",
+    "stop": 34.65,
+    "target": null,
+    "max_loss": 31.04,
+    "or_high": 36.19,
+    "or_low": 34.66,
+    "leverage": 2.0,
+    "trade_no": 1,
+    "range_pct": 4.41
+  },
   "trades": [
     {
       "date": "2026-12-18",
