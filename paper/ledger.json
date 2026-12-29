@@ -1,26 +1,7 @@
 {
   "start": 500.0,
-  "equity": 492.21,
-  "open": {
-    "date": "2026-12-29",
-    "symbol": "SPCX",
-    "qty": 2,
-    "fill": 157.02,
-    "fill_time": "10:28",
-    "stop": 153.78,
-    "target": 163.5,
-    "max_loss": 6.48,
-    "or_high": 154.65,
-    "or_low": 152.91,
-    "skipped": [
-      "ADI: back under its range high",
-      "ECHO: back under its range high",
-      "META: sizing refused (No order: one share of META costs $727.81, more than your position cap limit (90% of $492.)",
-      "APP: sizing refused (No order: one share of APP costs $496.59, more than your position cap limit (90% of $492.2)",
-      "ATI: back under its range high",
-      "FCX: back under its range high"
-    ]
-  },
+  "equity": 487.19,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -597,6 +578,24 @@
       "pnl": -3.52,
       "ret_pct": -0.71,
       "equity": 492.21
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "SPCX",
+      "qty": 2,
+      "fill": 157.02,
+      "fill_time": "10:28",
+      "stop": 153.78,
+      "target": 163.5,
+      "max_loss": 6.48,
+      "or_high": 154.65,
+      "or_low": 152.91,
+      "exit": 154.51,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -5.02,
+      "ret_pct": -1.02,
+      "equity": 487.19
     }
   ]
 }

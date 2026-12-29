@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 296.62,
-  "open": {
-    "date": "2026-12-29",
-    "symbol": "BEP",
-    "qty": 16,
-    "fill": 36.59,
-    "fill_time": "10:42",
-    "stop": 34.65,
-    "target": null,
-    "max_loss": 31.04,
-    "or_high": 36.19,
-    "or_low": 34.66,
-    "leverage": 2.0,
-    "trade_no": 1,
-    "range_pct": 4.41
-  },
+  "equity": 303.18,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-18",
@@ -142,6 +128,27 @@
       "pnl": -4.5,
       "ret_pct": -1.49,
       "equity": 296.62
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "BEP",
+      "qty": 16,
+      "fill": 36.59,
+      "fill_time": "10:42",
+      "stop": 34.65,
+      "target": null,
+      "max_loss": 31.04,
+      "or_high": 36.19,
+      "or_low": 34.66,
+      "leverage": 2.0,
+      "trade_no": 1,
+      "range_pct": 4.41,
+      "exit": 37.0,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 6.56,
+      "ret_pct": 2.21,
+      "equity": 303.18
     }
   ]
 }

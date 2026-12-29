@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 983.35,
-  "open": {
-    "date": "2026-12-29",
-    "symbol": "TXG",
-    "qty": 26,
-    "fill": 74.31,
-    "fill_time": "10:28",
-    "stop": 70.83,
-    "target": null,
-    "max_loss": 90.48,
-    "or_high": 72.31,
-    "or_low": 70.84,
-    "leverage": 2.0,
-    "range_pct": 2.08
-  },
+  "equity": 938.89,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -595,6 +582,26 @@
       "pnl": 75.4,
       "ret_pct": 8.3,
       "equity": 983.35
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "TXG",
+      "qty": 26,
+      "fill": 74.31,
+      "fill_time": "10:28",
+      "stop": 70.83,
+      "target": null,
+      "max_loss": 90.48,
+      "or_high": 72.31,
+      "or_low": 70.84,
+      "leverage": 2.0,
+      "range_pct": 2.08,
+      "exit": 72.6,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -44.46,
+      "ret_pct": -4.52,
+      "equity": 938.89
     }
   ]
 }

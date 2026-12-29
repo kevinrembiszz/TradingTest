@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 487.52,
-  "open": {
-    "date": "2026-12-29",
-    "symbol": "SPCX",
-    "qty": 3,
-    "fill": 157.02,
-    "fill_time": "10:28",
-    "stop": 153.78,
-    "target": 163.5,
-    "max_loss": 9.72,
-    "or_high": 154.65,
-    "or_low": 152.91
-  },
+  "equity": 479.99,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -589,6 +578,24 @@
       "pnl": -3.52,
       "ret_pct": -0.72,
       "equity": 487.52
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "SPCX",
+      "qty": 3,
+      "fill": 157.02,
+      "fill_time": "10:28",
+      "stop": 153.78,
+      "target": 163.5,
+      "max_loss": 9.72,
+      "or_high": 154.65,
+      "or_low": 152.91,
+      "exit": 154.51,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -7.53,
+      "ret_pct": -1.54,
+      "equity": 479.99
     }
   ]
 }
