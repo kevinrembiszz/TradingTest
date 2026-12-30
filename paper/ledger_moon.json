@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 938.89,
-  "open": null,
+  "open": {
+    "date": "2026-12-30",
+    "symbol": "ARQQ",
+    "qty": 81,
+    "fill": 23.07,
+    "fill_time": "10:28",
+    "stop": 19.54,
+    "target": null,
+    "max_loss": 285.93,
+    "or_high": 21.42,
+    "or_low": 19.55,
+    "leverage": 2.0,
+    "range_pct": 9.57
+  },
   "days": [
     {
       "date": "2026-11-16",

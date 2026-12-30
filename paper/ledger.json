@@ -1,7 +1,24 @@
 {
   "start": 500.0,
   "equity": 487.19,
-  "open": null,
+  "open": {
+    "date": "2026-12-30",
+    "symbol": "NCLH",
+    "qty": 24,
+    "fill": 17.69,
+    "fill_time": "10:28",
+    "stop": 17.57,
+    "target": 17.93,
+    "max_loss": 2.88,
+    "or_high": 17.66,
+    "or_low": 17.49,
+    "skipped": [
+      "ACN: back under its range high",
+      "BP: back under its range high",
+      "MAR: back under its range high",
+      "MPC: back under its range high"
+    ]
+  },
   "days": [
     {
       "date": "2026-11-11",

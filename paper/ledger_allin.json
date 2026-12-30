@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 479.99,
-  "open": null,
+  "open": {
+    "date": "2026-12-30",
+    "symbol": "NCLH",
+    "qty": 27,
+    "fill": 17.69,
+    "fill_time": "10:28",
+    "stop": 17.57,
+    "target": 17.93,
+    "max_loss": 3.24,
+    "or_high": 17.66,
+    "or_low": 17.49
+  },
   "days": [
     {
       "date": "2026-11-11",
