@@ -1,7 +1,23 @@
 {
   "start": 500.0,
   "equity": 496.92,
-  "open": null,
+  "open": {
+    "date": "2026-12-30",
+    "symbol": "S",
+    "fill": 40.58,
+    "stop": 37.49,
+    "or_high": 39.64,
+    "or_low": 37.5,
+    "qty": 2,
+    "fill_time": "10:46",
+    "target": null,
+    "max_loss": 7.53,
+    "risk_pct": 1.52,
+    "leverage": 0.16,
+    "trade_no": 1,
+    "stamp": "RISK | RISKDESK 2026-12-30 S | PASS | 2 sh, stressed risk 1.52%",
+    "range_pct": 5.71
+  },
   "trades": [
     {
       "date": "2026-12-21",
@@ -173,6 +189,15 @@
       "time": "10:46",
       "passed_over": [
         "MRNA: gate failed: risk_per_trade (1 share already over 2% at the stressed stop)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:46",
+      "passed_over": [
+        "DFLI: gate failed: chase (entry 46.88% above the range high 3.69 (max 3%))",
+        "CYPH: gate failed: chase (entry 5.97% above the range high 18.60 (max 3%))",
+        "RBRK: gate failed: risk_per_trade (1 share already over 2% at the stressed stop)"
       ]
     }
   ]
