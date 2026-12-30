@@ -1,23 +1,7 @@
 {
   "start": 500.0,
-  "equity": 496.92,
-  "open": {
-    "date": "2026-12-30",
-    "symbol": "S",
-    "fill": 40.58,
-    "stop": 37.49,
-    "or_high": 39.64,
-    "or_low": 37.5,
-    "qty": 2,
-    "fill_time": "10:46",
-    "target": null,
-    "max_loss": 7.53,
-    "risk_pct": 1.52,
-    "leverage": 0.16,
-    "trade_no": 1,
-    "stamp": "RISK | RISKDESK 2026-12-30 S | PASS | 2 sh, stressed risk 1.52%",
-    "range_pct": 5.71
-  },
+  "equity": 494.8,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-21",
@@ -156,6 +140,29 @@
       "pnl": 2.6,
       "ret_pct": 0.53,
       "equity": 496.92
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "S",
+      "fill": 40.58,
+      "stop": 37.49,
+      "or_high": 39.64,
+      "or_low": 37.5,
+      "qty": 2,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 7.53,
+      "risk_pct": 1.52,
+      "leverage": 0.16,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-30 S | PASS | 2 sh, stressed risk 1.52%",
+      "range_pct": 5.71,
+      "exit": 39.52,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -2.12,
+      "ret_pct": -0.43,
+      "equity": 494.8
     }
   ],
   "rejects": [

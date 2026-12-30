@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 938.89,
-  "open": {
-    "date": "2026-12-30",
-    "symbol": "ARQQ",
-    "qty": 81,
-    "fill": 23.07,
-    "fill_time": "10:28",
-    "stop": 19.54,
-    "target": null,
-    "max_loss": 285.93,
-    "or_high": 21.42,
-    "or_low": 19.55,
-    "leverage": 2.0,
-    "range_pct": 9.57
-  },
+  "equity": 912.97,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -615,6 +602,26 @@
       "pnl": -44.46,
       "ret_pct": -4.52,
       "equity": 938.89
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "ARQQ",
+      "qty": 81,
+      "fill": 23.07,
+      "fill_time": "10:28",
+      "stop": 19.54,
+      "target": null,
+      "max_loss": 285.93,
+      "or_high": 21.42,
+      "or_low": 19.55,
+      "leverage": 2.0,
+      "range_pct": 9.57,
+      "exit": 22.75,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -25.92,
+      "ret_pct": -2.76,
+      "equity": 912.97
     }
   ]
 }

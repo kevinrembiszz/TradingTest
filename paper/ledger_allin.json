@@ -1,18 +1,7 @@
 {
   "start": 500,
-  "equity": 479.99,
-  "open": {
-    "date": "2026-12-30",
-    "symbol": "NCLH",
-    "qty": 27,
-    "fill": 17.69,
-    "fill_time": "10:28",
-    "stop": 17.57,
-    "target": 17.93,
-    "max_loss": 3.24,
-    "or_high": 17.66,
-    "or_low": 17.49
-  },
+  "equity": 476.48,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -607,6 +596,24 @@
       "pnl": -7.53,
       "ret_pct": -1.54,
       "equity": 479.99
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "NCLH",
+      "qty": 27,
+      "fill": 17.69,
+      "fill_time": "10:28",
+      "stop": 17.57,
+      "target": 17.93,
+      "max_loss": 3.24,
+      "or_high": 17.66,
+      "or_low": 17.49,
+      "exit": 17.56,
+      "exit_how": "stop",
+      "exit_time": "11:45",
+      "pnl": -3.51,
+      "ret_pct": -0.73,
+      "equity": 476.48
     }
   ]
 }
