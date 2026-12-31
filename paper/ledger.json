@@ -1,19 +1,7 @@
 {
   "start": 500.0,
-  "equity": 484.07,
-  "open": {
-    "date": "2026-12-31",
-    "symbol": "CDE",
-    "qty": 36,
-    "fill": 11.89,
-    "fill_time": "10:27",
-    "stop": 11.69,
-    "target": 12.29,
-    "max_loss": 7.2,
-    "or_high": 11.81,
-    "or_low": 11.57,
-    "skipped": []
-  },
+  "equity": 476.51,
+  "open": null,
   "days": [
     {
       "date": "2026-11-11",
@@ -626,6 +614,24 @@
       "pnl": -3.12,
       "ret_pct": -0.64,
       "equity": 484.07
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "CDE",
+      "qty": 36,
+      "fill": 11.89,
+      "fill_time": "10:27",
+      "stop": 11.69,
+      "target": 12.29,
+      "max_loss": 7.2,
+      "or_high": 11.81,
+      "or_low": 11.57,
+      "exit": 11.68,
+      "exit_how": "stop",
+      "exit_time": "11:35",
+      "pnl": -7.56,
+      "ret_pct": -1.56,
+      "equity": 476.51
     }
   ]
 }

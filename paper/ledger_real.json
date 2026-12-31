@@ -4,7 +4,7 @@
     "SAFE": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 422.86,
+      "equity": 413.17,
       "days": [
         {
           "date": "2026-11-11",
@@ -610,14 +610,32 @@
           "sim_qty": 24,
           "sim_pnl": -3.12,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-31",
+          "symbol": "CDE",
+          "qty": 31,
+          "entry": 11.92,
+          "exit": 11.63,
+          "how": "stop",
+          "slip_pct": 0.254,
+          "fees": 0.7,
+          "friction": -3.18,
+          "leverage": null,
+          "pnl": -9.69,
+          "ret_pct": -2.29,
+          "equity": 413.17,
+          "sim_qty": 36,
+          "sim_pnl": -7.56,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 484.07
+      "sim_equity": 476.51
     },
     "ALL-IN": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 413.49,
+      "equity": 402.93,
       "days": [
         {
           "date": "2026-11-11",
@@ -1230,14 +1248,32 @@
           "sim_qty": 27,
           "sim_pnl": -3.51,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-31",
+          "symbol": "CDE",
+          "qty": 34,
+          "entry": 11.92,
+          "exit": 11.63,
+          "how": "stop",
+          "slip_pct": 0.254,
+          "fees": 0.7,
+          "friction": -3.42,
+          "leverage": null,
+          "pnl": -10.56,
+          "ret_pct": -2.55,
+          "equity": 402.93,
+          "sim_qty": 40,
+          "sim_pnl": -8.4,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 476.48
+      "sim_equity": 468.08
     },
     "MOONSHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 571.64,
+      "equity": 551.69,
       "days": [
         {
           "date": "2026-11-16",
@@ -1796,14 +1832,32 @@
           "sim_qty": 81,
           "sim_pnl": -25.92,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-31",
+          "symbol": "TGB",
+          "qty": 77,
+          "entry": 7.37,
+          "exit": 7.12,
+          "how": "flat by 15:55",
+          "slip_pct": 0.707,
+          "fees": 0.7,
+          "friction": -8.4,
+          "leverage": 1.0,
+          "pnl": -19.95,
+          "ret_pct": -3.49,
+          "equity": 551.69,
+          "sim_qty": 249,
+          "sim_pnl": -37.35,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 912.97
+      "sim_equity": 875.62
     },
     "MULTISHOT": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 354.52,
+      "equity": 273.2,
       "days": [
         {
           "date": "2026-12-18",
@@ -1948,9 +2002,45 @@
           "sim_qty": 30,
           "sim_pnl": -4.8,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-31",
+          "symbol": "JLHL",
+          "qty": 13,
+          "entry": 25.73,
+          "exit": 21.39,
+          "how": "stop",
+          "slip_pct": 0.972,
+          "fees": 0.7,
+          "friction": -9.28,
+          "leverage": 1.0,
+          "pnl": -57.12,
+          "ret_pct": -16.11,
+          "equity": 297.4,
+          "sim_qty": 23,
+          "sim_pnl": -84.64,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-31",
+          "symbol": "JEM",
+          "qty": 50,
+          "entry": 5.91,
+          "exit": 5.44,
+          "how": "flat by 15:55",
+          "slip_pct": 1.393,
+          "fees": 0.7,
+          "friction": -8.7,
+          "leverage": 1.0,
+          "pnl": -24.2,
+          "ret_pct": -8.14,
+          "equity": 273.2,
+          "sim_qty": 73,
+          "sim_pnl": -22.63,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 298.38
+      "sim_equity": 191.11
     },
     "LIVESHOT": {
       "start": 500.0,
@@ -1981,7 +2071,7 @@
     "RISKDESK": {
       "start": 500.0,
       "fx_fee": 2.0,
-      "equity": 481.09,
+      "equity": 475.04,
       "days": [
         {
           "date": "2026-12-21",
@@ -2108,9 +2198,45 @@
           "sim_qty": 2,
           "sim_pnl": -2.12,
           "gap_flag": false
+        },
+        {
+          "date": "2026-12-31",
+          "symbol": "JLHL",
+          "qty": 1,
+          "entry": 26.27,
+          "exit": 21.39,
+          "how": "stop",
+          "slip_pct": 0.972,
+          "fees": 0.47,
+          "friction": -1.13,
+          "leverage": null,
+          "pnl": -5.35,
+          "ret_pct": -1.11,
+          "equity": 475.74,
+          "sim_qty": 1,
+          "sim_pnl": -4.22,
+          "gap_flag": false
+        },
+        {
+          "date": "2026-12-31",
+          "symbol": "OLN",
+          "qty": 9,
+          "entry": 14.73,
+          "exit": 14.73,
+          "how": "flat by 15:55",
+          "slip_pct": 0.293,
+          "fees": 0.7,
+          "friction": -1.42,
+          "leverage": null,
+          "pnl": -0.7,
+          "ret_pct": -0.15,
+          "equity": 475.04,
+          "sim_qty": 10,
+          "sim_pnl": 0.8,
+          "gap_flag": false
         }
       ],
-      "sim_equity": 494.8
+      "sim_equity": 491.38
     }
   }
 }

@@ -1,21 +1,7 @@
 {
   "start": 500.0,
-  "equity": 213.74,
-  "open": {
-    "date": "2026-12-31",
-    "symbol": "JEM",
-    "qty": 73,
-    "fill": 5.83,
-    "fill_time": "14:42",
-    "stop": 4.02,
-    "target": null,
-    "max_loss": 132.13,
-    "or_high": 4.83,
-    "or_low": 4.03,
-    "leverage": 2.0,
-    "trade_no": 2,
-    "range_pct": 19.85
-  },
+  "equity": 191.11,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-18",
@@ -205,6 +191,27 @@
       "pnl": -84.64,
       "ret_pct": -28.37,
       "equity": 213.74
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "JEM",
+      "qty": 73,
+      "fill": 5.83,
+      "fill_time": "14:42",
+      "stop": 4.02,
+      "target": null,
+      "max_loss": 132.13,
+      "or_high": 4.83,
+      "or_low": 4.03,
+      "leverage": 2.0,
+      "trade_no": 2,
+      "range_pct": 19.85,
+      "exit": 5.52,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -22.63,
+      "ret_pct": -10.59,
+      "equity": 191.11
     }
   ]
 }

@@ -1,20 +1,7 @@
 {
   "start": 500,
-  "equity": 912.97,
-  "open": {
-    "date": "2026-12-31",
-    "symbol": "TGB",
-    "qty": 249,
-    "fill": 7.32,
-    "fill_time": "10:27",
-    "stop": 6.83,
-    "target": null,
-    "max_loss": 122.01,
-    "or_high": 7.26,
-    "or_low": 6.84,
-    "leverage": 2.0,
-    "range_pct": 6.14
-  },
+  "equity": 875.62,
+  "open": null,
   "days": [
     {
       "date": "2026-11-16",
@@ -635,6 +622,26 @@
       "pnl": -25.92,
       "ret_pct": -2.76,
       "equity": 912.97
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "TGB",
+      "qty": 249,
+      "fill": 7.32,
+      "fill_time": "10:27",
+      "stop": 6.83,
+      "target": null,
+      "max_loss": 122.01,
+      "or_high": 7.26,
+      "or_low": 6.84,
+      "leverage": 2.0,
+      "range_pct": 6.14,
+      "exit": 7.17,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -37.35,
+      "ret_pct": -4.09,
+      "equity": 875.62
     }
   ]
 }

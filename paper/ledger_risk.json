@@ -1,23 +1,7 @@
 {
   "start": 500.0,
-  "equity": 490.58,
-  "open": {
-    "date": "2026-12-31",
-    "symbol": "OLN",
-    "fill": 14.69,
-    "stop": 13.93,
-    "or_high": 14.34,
-    "or_low": 13.94,
-    "qty": 10,
-    "fill_time": "14:47",
-    "target": null,
-    "max_loss": 9.12,
-    "risk_pct": 1.86,
-    "leverage": 0.3,
-    "trade_no": 2,
-    "stamp": "RISK | RISKDESK 2026-12-31 OLN | PASS | 10 sh, stressed risk 1.86%",
-    "range_pct": 2.87
-  },
+  "equity": 491.38,
+  "open": null,
   "trades": [
     {
       "date": "2026-12-21",
@@ -202,6 +186,29 @@
       "pnl": -4.22,
       "ret_pct": -0.85,
       "equity": 490.58
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "OLN",
+      "fill": 14.69,
+      "stop": 13.93,
+      "or_high": 14.34,
+      "or_low": 13.94,
+      "qty": 10,
+      "fill_time": "14:47",
+      "target": null,
+      "max_loss": 9.12,
+      "risk_pct": 1.86,
+      "leverage": 0.3,
+      "trade_no": 2,
+      "stamp": "RISK | RISKDESK 2026-12-31 OLN | PASS | 10 sh, stressed risk 1.86%",
+      "range_pct": 2.87,
+      "exit": 14.77,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 0.8,
+      "ret_pct": 0.16,
+      "equity": 491.38
     }
   ],
   "rejects": [
