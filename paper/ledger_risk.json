@@ -206,6 +206,13 @@
         "CYPH: gate failed: chase (entry 5.97% above the range high 18.60 (max 3%))",
         "RBRK: gate failed: risk_per_trade (1 share already over 2% at the stressed stop)"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "10:42",
+      "passed_over": [
+        "JLHL: gate failed: chase (entry 11.01% above the range high 25.42 (max 3%))"
+      ]
     }
   ]
 }

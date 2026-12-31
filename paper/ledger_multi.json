@@ -1,7 +1,21 @@
 {
   "start": 500.0,
   "equity": 298.38,
-  "open": null,
+  "open": {
+    "date": "2026-12-31",
+    "symbol": "JLHL",
+    "qty": 23,
+    "fill": 25.48,
+    "fill_time": "10:42",
+    "stop": 21.81,
+    "target": null,
+    "max_loss": 84.41,
+    "or_high": 25.42,
+    "or_low": 21.83,
+    "leverage": 2.0,
+    "trade_no": 1,
+    "range_pct": 16.45
+  },
   "trades": [
     {
       "date": "2026-12-18",
