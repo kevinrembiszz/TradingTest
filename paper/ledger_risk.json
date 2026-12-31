@@ -1,7 +1,23 @@
 {
   "start": 500.0,
   "equity": 494.8,
-  "open": null,
+  "open": {
+    "date": "2026-12-31",
+    "symbol": "JLHL",
+    "fill": 26.02,
+    "stop": 21.81,
+    "or_high": 25.42,
+    "or_low": 21.83,
+    "qty": 1,
+    "fill_time": "11:42",
+    "target": null,
+    "max_loss": 5.1,
+    "risk_pct": 1.03,
+    "leverage": 0.05,
+    "trade_no": 1,
+    "stamp": "RISK | RISKDESK 2026-12-31 JLHL | PASS | 1 sh, stressed risk 1.03%",
+    "range_pct": 16.45
+  },
   "trades": [
     {
       "date": "2026-12-21",
@@ -213,6 +229,11 @@
       "passed_over": [
         "JLHL: gate failed: chase (entry 11.01% above the range high 25.42 (max 3%))"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:42",
+      "passed_over": []
     }
   ]
 }
