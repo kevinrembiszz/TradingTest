@@ -1,7 +1,20 @@
 {
   "start": 500,
   "equity": 912.97,
-  "open": null,
+  "open": {
+    "date": "2026-12-31",
+    "symbol": "TGB",
+    "qty": 249,
+    "fill": 7.32,
+    "fill_time": "10:27",
+    "stop": 6.83,
+    "target": null,
+    "max_loss": 122.01,
+    "or_high": 7.26,
+    "or_low": 6.84,
+    "leverage": 2.0,
+    "range_pct": 6.14
+  },
   "days": [
     {
       "date": "2026-11-16",

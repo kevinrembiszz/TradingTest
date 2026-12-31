@@ -1,7 +1,18 @@
 {
   "start": 500,
   "equity": 476.48,
-  "open": null,
+  "open": {
+    "date": "2026-12-31",
+    "symbol": "CDE",
+    "qty": 40,
+    "fill": 11.89,
+    "fill_time": "10:27",
+    "stop": 11.69,
+    "target": 12.29,
+    "max_loss": 8.0,
+    "or_high": 11.81,
+    "or_low": 11.57
+  },
   "days": [
     {
       "date": "2026-11-11",
