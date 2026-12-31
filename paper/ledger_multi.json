@@ -1,20 +1,20 @@
 {
   "start": 500.0,
-  "equity": 298.38,
+  "equity": 213.74,
   "open": {
     "date": "2026-12-31",
-    "symbol": "JLHL",
-    "qty": 23,
-    "fill": 25.48,
-    "fill_time": "10:42",
-    "stop": 21.81,
+    "symbol": "JEM",
+    "qty": 73,
+    "fill": 5.83,
+    "fill_time": "14:42",
+    "stop": 4.02,
     "target": null,
-    "max_loss": 84.41,
-    "or_high": 25.42,
-    "or_low": 21.83,
+    "max_loss": 132.13,
+    "or_high": 4.83,
+    "or_low": 4.03,
     "leverage": 2.0,
-    "trade_no": 1,
-    "range_pct": 16.45
+    "trade_no": 2,
+    "range_pct": 19.85
   },
   "trades": [
     {
@@ -184,6 +184,27 @@
       "pnl": -4.8,
       "ret_pct": -1.58,
       "equity": 298.38
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "JLHL",
+      "qty": 23,
+      "fill": 25.48,
+      "fill_time": "10:42",
+      "stop": 21.81,
+      "target": null,
+      "max_loss": 84.41,
+      "or_high": 25.42,
+      "or_low": 21.83,
+      "leverage": 2.0,
+      "trade_no": 1,
+      "range_pct": 16.45,
+      "exit": 21.8,
+      "exit_how": "stop",
+      "exit_time": "13:35",
+      "pnl": -84.64,
+      "ret_pct": -28.37,
+      "equity": 213.74
     }
   ]
 }
