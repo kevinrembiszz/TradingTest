@@ -1,7 +1,269 @@
 {
   "start": 500.0,
-  "equity": 500.0,
-  "open": null,
-  "trades": [],
-  "rejects": []
+  "equity": 490.58,
+  "open": {
+    "date": "2026-12-31",
+    "symbol": "OLN",
+    "fill": 14.69,
+    "stop": 13.93,
+    "or_high": 14.34,
+    "or_low": 13.94,
+    "qty": 10,
+    "fill_time": "14:47",
+    "target": null,
+    "max_loss": 9.12,
+    "risk_pct": 1.86,
+    "leverage": 0.3,
+    "trade_no": 2,
+    "stamp": "RISK | RISKDESK 2026-12-31 OLN | PASS | 10 sh, stressed risk 1.86%",
+    "range_pct": 2.87
+  },
+  "trades": [
+    {
+      "date": "2026-12-21",
+      "symbol": "CSBR",
+      "fill": 15.92,
+      "stop": 12.31,
+      "or_high": 15.8,
+      "or_low": 12.32,
+      "qty": 2,
+      "fill_time": "10:47",
+      "target": null,
+      "max_loss": 8.55,
+      "risk_pct": 1.71,
+      "leverage": 0.06,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-21 CSBR | PASS | 2 sh, stressed risk 1.71%",
+      "range_pct": 28.25,
+      "exit": 13.15,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -5.54,
+      "ret_pct": -1.11,
+      "equity": 494.46
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "MP",
+      "fill": 40.56,
+      "stop": 37.55,
+      "or_high": 39.63,
+      "or_low": 37.56,
+      "qty": 2,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 7.36,
+      "risk_pct": 1.49,
+      "leverage": 0.16,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-22 MP | PASS | 2 sh, stressed risk 1.49%",
+      "range_pct": 5.51,
+      "exit": 40.69,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 0.26,
+      "ret_pct": 0.05,
+      "equity": 494.72
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "ALM",
+      "fill": 9.35,
+      "stop": 8.79,
+      "or_high": 9.33,
+      "or_low": 8.8,
+      "qty": 13,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 9.58,
+      "risk_pct": 1.94,
+      "leverage": 0.25,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-23 ALM | PASS | 13 sh, stressed risk 1.94%",
+      "range_pct": 6.02,
+      "exit": 9.26,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -1.17,
+      "ret_pct": -0.24,
+      "equity": 493.55
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "AGLT",
+      "fill": 17.33,
+      "stop": 15.27,
+      "or_high": 17.05,
+      "or_low": 15.28,
+      "qty": 4,
+      "fill_time": "10:47",
+      "target": null,
+      "max_loss": 9.83,
+      "risk_pct": 1.99,
+      "leverage": 0.14,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-24 AGLT | PASS | 4 sh, stressed risk 1.99%",
+      "range_pct": 11.58,
+      "exit": 17.79,
+      "exit_how": "flat at the last bar",
+      "exit_time": "13:00",
+      "pnl": 1.84,
+      "ret_pct": 0.37,
+      "equity": 495.39
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "DLTR",
+      "fill": 154.67,
+      "stop": 147.86,
+      "or_high": 154.48,
+      "or_low": 147.87,
+      "qty": 1,
+      "fill_time": "10:56",
+      "target": null,
+      "max_loss": 8.32,
+      "risk_pct": 1.68,
+      "leverage": 0.31,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-28 DLTR | PASS | 1 sh, stressed risk 1.68%",
+      "range_pct": 4.47,
+      "exit": 153.6,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -1.07,
+      "ret_pct": -0.22,
+      "equity": 494.32
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "BEP",
+      "fill": 36.35,
+      "stop": 34.65,
+      "or_high": 36.19,
+      "or_low": 34.66,
+      "qty": 4,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 8.53,
+      "risk_pct": 1.73,
+      "leverage": 0.29,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-29 BEP | PASS | 4 sh, stressed risk 1.73%",
+      "range_pct": 4.41,
+      "exit": 37.0,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": 2.6,
+      "ret_pct": 0.53,
+      "equity": 496.92
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "S",
+      "fill": 40.58,
+      "stop": 37.49,
+      "or_high": 39.64,
+      "or_low": 37.5,
+      "qty": 2,
+      "fill_time": "10:46",
+      "target": null,
+      "max_loss": 7.53,
+      "risk_pct": 1.52,
+      "leverage": 0.16,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-30 S | PASS | 2 sh, stressed risk 1.52%",
+      "range_pct": 5.71,
+      "exit": 39.52,
+      "exit_how": "flat by 15:55",
+      "exit_time": "15:55",
+      "pnl": -2.12,
+      "ret_pct": -0.43,
+      "equity": 494.8
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "JLHL",
+      "fill": 26.02,
+      "stop": 21.81,
+      "or_high": 25.42,
+      "or_low": 21.83,
+      "qty": 1,
+      "fill_time": "11:42",
+      "target": null,
+      "max_loss": 5.1,
+      "risk_pct": 1.03,
+      "leverage": 0.05,
+      "trade_no": 1,
+      "stamp": "RISK | RISKDESK 2026-12-31 JLHL | PASS | 1 sh, stressed risk 1.03%",
+      "range_pct": 16.45,
+      "exit": 21.8,
+      "exit_how": "stop",
+      "exit_time": "13:35",
+      "pnl": -4.22,
+      "ret_pct": -0.85,
+      "equity": 490.58
+    }
+  ],
+  "rejects": [
+    {
+      "date": "2026-12-21",
+      "time": "10:47",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:46",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:46",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:47",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:56",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:46",
+      "passed_over": [
+        "MRNA: gate failed: risk_per_trade (1 share already over 2% at the stressed stop)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:46",
+      "passed_over": [
+        "DFLI: gate failed: chase (entry 46.88% above the range high 3.69 (max 3%))",
+        "CYPH: gate failed: chase (entry 5.97% above the range high 18.60 (max 3%))",
+        "RBRK: gate failed: risk_per_trade (1 share already over 2% at the stressed stop)"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "10:42",
+      "passed_over": [
+        "JLHL: gate failed: chase (entry 11.01% above the range high 25.42 (max 3%))"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:42",
+      "passed_over": []
+    },
+    {
+      "date": "2026-12-31",
+      "time": "14:47",
+      "passed_over": [
+        "JEM: gate failed: chase (entry 24.64% above the range high 4.83 (max 3%))"
+      ]
+    }
+  ]
 }
